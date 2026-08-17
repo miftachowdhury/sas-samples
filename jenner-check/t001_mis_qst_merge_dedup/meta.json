@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_mis_qst_merge_dedup",
+  "source_file": "SAS_Sample_1.sas",
+  "source_blob_sha": "636c51ab672091da96b48eeedab8ecd63699855d",
+  "source_commit": "d8d2b13e7fc5e9ca7a4e034e9387076ee9bd9866",
+  "notes": "Original merges a redacted MIS export with a redacted baseline questionnaire (both via PROC IMPORT of csvs under bracket-redacted directories) on a bracketed placeholder key '[CBO]_ID', which is not legal SAS syntax; this bundle de-brackets the key to CBO_ID (the same identifier the author's own LABEL text already uses) and replaces both PROC IMPORTs with small inline DATALINES blocks shaped like the two source extracts. The de-dup sort, MIS/QST match via MERGE + IN=, ICF/MIS-only exclusions, and the Q1-Q7 straight-lining detector are the author's unmodified logic."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_fq_scale_recode",
+  "source_file": "SAS_Sample_2.sas",
+  "source_blob_sha": "06407e0b25d0469bf7eba584ed292c60cbc9429c",
+  "source_commit": "d8d2b13e7fc5e9ca7a4e034e9387076ee9bd9866",
+  "notes": "Original reads a parole-officer follow-up questionnaire via PROC IMPORT of an .xlsx and a cross-reference SAS dataset via a LIBNAME to a redacted directory, merges them on po_name, and QCs the merge with PROC FREQ before recoding Part 1/Part 2 questionnaire items. This bundle mocks the already-merged, QC'd extract (fq3 in the original) with a small inline DATALINES block and drops the %SHOWDS01 utility-macro call and the sav.&savefile save step, both of which depend on artifacts outside the repo. The Part 1 reverse-scoring + 0-3 rescale and the Part 2 coach-view scale construction (including the training_stat=0 missing-set branch) are the author's unmodified logic."
+}

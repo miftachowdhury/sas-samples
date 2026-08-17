@@ -1,0 +1,29 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option LINESIZE changed to 256.
+NOTE: Option PAGESIZE changed to 65.
+NOTE: Option YEARCUTOFF changed to 1935.
+NOTE: DATA fq3
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote fq3 (5 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA fq4
+
+
+NOTE: Read 5 rows from fq3.
+NOTE: Wrote fq4 (5 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=fq4
+
+NOTE: PROC CONTENTS completed: 5 observations, 36 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=fq4
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
