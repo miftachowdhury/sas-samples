@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T21:21:33.566273Z",
+  "_captured_run_id": "r_6266220fae4a400e9dd101208606c31c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote MIS_1 (6 rows, 4 columns).",
+    "NOTE: Wrote QST_s (6 rows, 10 columns).",
+    "NOTE: Wrote match_check (7 rows, 15 columns).",
+    "NOTE: Wrote merged_2 (5 rows, 15 columns).",
+    "NOTE: Wrote straight_line (5 rows, 10 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

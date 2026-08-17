@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T21:21:58.320131Z",
+  "_captured_run_id": "r_3245418664ce4a44ad8dbcb115009040",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote fq3 (5 rows, 15 columns).",
+    "NOTE: Wrote fq4 (5 rows, 36 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
